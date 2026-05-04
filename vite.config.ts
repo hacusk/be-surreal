@@ -23,8 +23,8 @@ export default defineConfig({
         background_color: '#0a0a0a',
         display: 'standalone',
         orientation: 'portrait',
-        scope: '/',
-        start_url: '/',
+        scope: '/be-surreal/',
+        start_url: '/be-surreal/',
         icons: [
           {
             src: 'icon.svg',
