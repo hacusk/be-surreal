@@ -1,0 +1,39 @@
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.button {
+  background: #111;
+  color: #fff;
+  border: 1px solid #333;
+  padding: 12px 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-family: inherit;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.button:hover {
+  border-color: #666;
+}
+
+.active {
+  background: #fff;
+  color: #000;
+  border-color: #fff;
+}
+
+@media (max-width: 480px) {
+  .buttons {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

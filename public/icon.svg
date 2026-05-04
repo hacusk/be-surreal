@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- App icon background -->
+  <rect width="512" height="512" rx="112" fill="#0a0a0a"/>
+
+  <!-- Main frame (portrait) -->
+  <rect x="112" y="72" width="288" height="368" rx="28" fill="none" stroke="white" stroke-width="28"/>
+
+  <!-- Sub window (PiP, top-left) -->
+  <rect x="144" y="104" width="104" height="130" rx="16" fill="#0a0a0a" stroke="white" stroke-width="20"/>
+</svg>

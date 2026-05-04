@@ -1,0 +1,75 @@
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+header h1 {
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+header p {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #888;
+  letter-spacing: 0.02em;
+}
+
+.dropzones {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.previewSection {
+  margin-bottom: 32px;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.downloadBtn {
+  background: #fff;
+  color: #000;
+  border: none;
+  padding: 16px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  letter-spacing: 0.02em;
+  transition: opacity 0.15s, transform 0.05s;
+  margin-top: 8px;
+}
+
+.downloadBtn:hover:not(:disabled) {
+  opacity: 0.85;
+}
+
+.downloadBtn:active:not(:disabled) {
+  transform: scale(0.99);
+}
+
+.downloadBtn:disabled {
+  background: #222;
+  color: #555;
+  cursor: not-allowed;
+}
+
+@media (max-width: 480px) {
+  .dropzones {
+    grid-template-columns: 1fr;
+  }
+}
