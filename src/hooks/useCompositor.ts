@@ -103,8 +103,17 @@ function compose(main: ImageState, sub: ImageState, position: Position): HTMLCan
 export function download(main: ImageState, sub: ImageState, position: Position): void {
   const canvas = compose(main, sub, position)
   canvas.toBlob(
-    (blob) => {
+    async (blob) => {
       if (!blob) return
+      const file = new File([blob], 'besurreal.jpg', { type: 'image/jpeg' })
+      if (navigator.canShare?.({ files: [file] })) {
+        try {
+          await navigator.share({ files: [file], title: 'BeSurreal.' })
+          return
+        } catch (e) {
+          if (e instanceof Error && e.name === 'AbortError') return
+        }
+      }
       const url = URL.createObjectURL(blob)
       const a = document.createElement('a')
       a.href = url
